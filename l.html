@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* === COLORS & FONTS === */
+    :root {
+      --pink1: #ff9a9e;
+      --pink2: #fad0c4;
+      --accent: #ff4f70;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, var(--pink1), var(--pink2));
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* === CARD === */
+    .card {
+      background: rgba(255, 255, 255, 0.92);
+      width: min(90%, 620px);
+      border-radius: 20px;
+      padding: 30px 25px 40px;
+      text-align: center;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+      animation: fadeIn 1.5s ease;
+    }
+
+    /* === IMAGE AREA === */
+    .photo {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      overflow: hidden;
+      border: 4px solid var(--accent);
+      box-shadow: 0 0 20px rgba(255, 79, 112, 0.3);
+    }
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* === TEXT === */
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 42px;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    /* === HEART (Perfectly Centered) === */
+    .heart {
+      position: relative;
+      width: 120px;   /* Change this to make it bigger/smaller */
+      height: 120px;
+      margin: 30px auto;
+      transform: rotate(45deg);
+      background-color: var(--accent);
+      animation: beat 1s infinite ease-in-out;
+    }
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      background-color: var(--accent);
+      border-radius: 50%;
+    }
+    .heart::before {
+      top: 0;
+      left: -60px;
+    }
+    .heart::after {
+      top: -60px;
+      left: 0;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: rotate(45deg) scale(1); }
+      50% { transform: rotate(45deg) scale(1.2); }
+    }
+
+    /* === SIGNATURE === */
+    .signature {
+      font-family: 'Dancing Script', cursive;
+      font-size: 26px;
+      color: #ff3366;
+      margin-top: 10px;
+    }
+
+    /* === ANIMATION === */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="photo">
+      <!-- 💞 Add your image file below -->
+      <img src="d.jpg" alt="Our photo">
+    </div>
+    <div>
+        <audio controls>
+      <source src="song.mp3" type="audio/mp3">
+      Your browser does not support the audio tag.
+    </audio></div>
+    <h1>For My Special Girl 💖</h1>
+    <p>
+      You are the reason my heart beats a little faster,<br>
+      my smile shines a little brighter,<br>
+      and my world feels a little warmer every day.
+      <br>Love you 1 thousand💫❤️ <br>
+      <br>
+      </p>
+
+    <div class="heart"></div>
+    <div class="signature">— Yours, Subhadeep 💌</div>
+    <a href=""></a>
+  </div>
+</body>
+</html>
